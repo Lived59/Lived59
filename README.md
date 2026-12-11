@@ -71,6 +71,7 @@ Tengo especial interés en el ecosistema .NET, el desarrollo web y la gestión d
 
 - **LinkedIn:** [Francisco Menchaca](https://www.linkedin.com/in/francisco-menchaca-a48a58298/)
 - **GitHub:** [Lived59](https://github.com/Lived59)
+- **Gmail:** franmenchaca2004@gmail.com
 
 ---
 
